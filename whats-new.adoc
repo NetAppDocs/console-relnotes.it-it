@@ -1519,6 +1519,6 @@ Per ulteriori informazioni, vedi link:https://docs.netapp.com/us-en/data-service
 
 ==== Avviso di deprecazione per la macchina virtuale
 
-La funzionalità Macchina virtuale verrà deprecata in Digital Advisor a ottobre 2026.
+La funzionalità Virtual Machine verrà deprecata in Digital Advisor a partire da gennaio 2027.
 
 Per domande o per condividere feedback, mailto:ng-activeiq-feedback@netapp.com[contatta il team di Active IQ].

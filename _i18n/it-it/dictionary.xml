@@ -192,7 +192,6 @@
   <block id="c1c74cf0737facb2879b7e9d70e13707" category="cell">Vai al<block ref="f887ca45067fd52c2ee2854f67f70a25" category="inline-link-rx"></block>.</block>
   <block id="1e464951e7ffdbf5ba8f20ee5038f44f" category="section-title">17 settembre 2026</block>
   <block id="9bb8a5cf038a4165b497e11d9718970b" category="cell">5.6.2 (31 agosto 2026)</block>
-  <block id="947172fbf1812b374d2eb98557cca1c0" category="paragraph">La funzionalità Macchina virtuale verrà deprecata in Digital Advisor a ottobre 2026.</block>
   <block id="b97fde06b7b518f77d6af8b950fd42b8" category="doc">Supporto per licenze basate sulla capacità nelle implementazioni in modalità privata</block>
   <block id="e7407e69cea5642ae9e0cd7198fe3213" category="paragraph">Ora puoi implementare i sistemi Cloud Volumes ONTAP in modalità privata con licenze basate sulla capacità in AWS, Azure e Google Cloud.</block>
   <block id="5ac8ab42faf3d93a6c3b6ad39ea1d0cf" category="paragraph">NetApp supporta solo il pacchetto Essentials per il modello di licensing basato sulla capacità in modalità privata. Acquista un pacchetto Essentials Bring-Your-Own License (BYOL) basato sulla capacità da NetApp e assegnalo al tuo sistema durante la distribuzione. I primi 500 GiB di capacità utilizzata non vengono conteggiati ai fini del pagamento della licenza. Puoi acquistare pacchetti aggiuntivi man mano che le tue esigenze di carico di lavoro crescono.</block>
@@ -721,4 +720,5 @@
   <block id="fa00def292d72c31ad27b5430afafb25" category="paragraph">Per iniziare a utilizzare NetApp Console local, vedi <block ref="7126962adebc2485c9fcbb16419c1980" category="inline-link-macro-rx"></block>. Per i requisiti specifici di Disaster Recovery, vedi <block ref="1948f81ffde2193cd3cf139909674067" category="inline-link-macro-rx"></block>.</block>
   <block id="6efa7b3ad8bbc6a0362640d01cfb3814" category="section-title">Carichi di lavoro di Oracle Database supportati in General Availability (GA)</block>
   <block id="ebd7b30fbab3e0b5517e4b9cd560d861" category="paragraph">Il supporto per i carichi di lavoro di Oracle Database non è più in stato di anteprima ed è ora generalmente disponibile (GA) in NetApp Backup and Recovery.</block>
+  <block id="a9774b702d96b0f62f2adc957df15d01" category="paragraph">La funzionalità Virtual Machine verrà deprecata in Digital Advisor a partire da gennaio 2027.</block>
 </blocks>

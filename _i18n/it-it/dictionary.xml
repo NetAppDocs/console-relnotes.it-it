@@ -709,7 +709,6 @@
   <block id="5ee6a785963193c89bfa43f16cf1e165" category="paragraph">Per i dettagli sulla distribuzione locale di NetApp Console, consulta <block ref="e835725378f44b4c4e32afb093ffbc5e" category="inline-link-rx"></block>.</block>
   <block id="7d044ca02faad5d4a4e7a3b6689c21d9" category="section-title">Miglioramento dei carichi di lavoro Kubernetes</block>
   <block id="a2b9ddf2f00935d4a0fcd2a956396492" category="paragraph">In questa versione, NetApp Backup and Recovery introduce il seguente miglioramento per i carichi di lavoro Kubernetes:</block>
-  <block id="e969e03f44a9ab7c8313029a3a6f165d" category="list-text">*Supporto GA per le risorse air-gapped*: se esegui NetApp Backup and Recovery in una distribuzione locale di NetApp Console, puoi individuare, proteggere e ripristinare le risorse Kubernetes air-gapped. Questa funzionalità non è più in anteprima ed è ora generalmente disponibile per questa versione.</block>
   <block id="ec6d9e81bff17ab38a80d5f456223f4a" category="section-title">01 dicembre 2026</block>
   <block id="eee7a138fe486c746b8a9421d0174abe" category="doc">Supporto locale di NetApp Console</block>
   <block id="adf610fb78d8199f9d7378a45430b055" category="paragraph">NetApp Disaster Recovery è ora supportato con NetApp Console local. NetApp Console local viene eseguito nella tua infrastruttura, quindi il tuo team controlla implementazione, connettività e operazioni quotidiane.</block>
@@ -791,4 +790,5 @@
   <block id="b6567779c58d90201dc4a27329076160" category="paragraph">Ora puoi proteggere i volumi OCI NSS assegnando una policy di snapshot o clonando un volume in Workload Factory.</block>
   <block id="5ac0b1132a792ee94b033cc2f5c98668" category="list-text">*Clonazione del volume*: clonare un volume per crearne una copia in lettura/scrittura a scopo di test, senza consentire agli utenti l'accesso ai dati di produzione.</block>
   <block id="4bc34b7a81efe4e4b845c865648ac72a" category="list-text">*Suddivisione del clone*: separa un volume clonato dal suo volume d'origine quando desideri che il clone diventi un volume indipendente.</block>
+  <block id="b2657a761f8e49e76ff5e50e521838dc" category="list-text">*Supporto GA per risorse isolate*: se esegui NetApp Backup and Recovery in NetApp Console local deployment, puoi rilevare, proteggere e ripristinare le risorse Kubernetes isolate. Questa funzionalità non è più in anteprima ed è ora generalmente disponibile per questa versione.</block>
 </blocks>

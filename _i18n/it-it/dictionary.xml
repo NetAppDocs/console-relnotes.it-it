@@ -744,51 +744,42 @@
   <block id="e98a8e79880e76af427cb5e2c419d610" category="paragraph"><block ref="e98a8e79880e76af427cb5e2c419d610" category="inline-link-macro-rx"></block></block>
   <block id="c0958d8c2ff7443c8127be9e654b5f79" category="paragraph">Puoi creare un volume in un pool di storage Ready Flex Unified ONTAP da Volumes Explorer per configurare lo storage senza usare ONTAP CLI o REST API di ONTAP.</block>
   <block id="2f41aecc905e88918d51891cf66c73ca" category="paragraph">Sono disponibili i seguenti miglioramenti per OCI NetApp Storage Service.</block>
-  <block id="a3d1ff8e9999762318268d1b4ba0b429" category="inline-link-macro">Scopri come creare una VM di storage</block>
-  <block id="0f23cadd4af19069d7687918f3e21ad0" category="paragraph"><block ref="0f23cadd4af19069d7687918f3e21ad0" category="inline-link-macro-rx"></block></block>
-  <block id="32ecc51ddff1386f0ac6df8abf13a7a2" category="inline-link-macro">Scopri come gestire i tag dei pool di storage</block>
-  <block id="2fd756cf1a07d476bf8ac3382d53f473" category="paragraph"><block ref="2fd756cf1a07d476bf8ac3382d53f473" category="inline-link-macro-rx"></block></block>
   <block id="120337e726f740d154cd27ef461cb86d" category="section-title">Crea, visualizza ed elimina i volumi OCI NSS</block>
-  <block id="2410d1e640833913d69daa0a0e025ad7" category="list-text"><block ref="2410d1e640833913d69daa0a0e025ad7" category="inline-link-macro-rx"></block></block>
-  <block id="22cf60459a25b93d83f8e9ca57499ffc" category="inline-link-macro">Scopri come visualizzare i dettagli del volume</block>
-  <block id="7908f6576296fcdc3ac165a5fc859d14" category="list-text"><block ref="7908f6576296fcdc3ac165a5fc859d14" category="inline-link-macro-rx"></block></block>
-  <block id="bbec4dae27fca5786f50f21f6c409b7a" category="inline-link-macro">Scopri come visualizzare il comando mount</block>
-  <block id="03b8c27ae1c1f7a3c7760578ce6a60ac" category="list-text"><block ref="03b8c27ae1c1f7a3c7760578ce6a60ac" category="inline-link-macro-rx"></block></block>
-  <block id="6e213fdd4846d93f0ba2020096fd3c24" category="inline-link-macro">Scopri come eliminare un volume</block>
-  <block id="23255ff634a179e563e36f3d295a9cf7" category="list-text"><block ref="23255ff634a179e563e36f3d295a9cf7" category="inline-link-macro-rx"></block></block>
-  <block id="649bc9c2448b0145f24bea18e07b21c3" category="list-text">*Impostazioni del volume*: modifica il carico di lavoro, gestisci i punti di montaggio (percorsi di giunzione), modifica i tag del volume e attiva o disattiva l'efficienza dello storage.</block>
-  <block id="064046da22d41d026cd61ea7126bff46" category="list-text">*Capacità del volume*: aumenta o diminuisci la dimensione allocata di un volume oppure attiva l'aumento automatico del volume per espanderlo fino a una dimensione massima.</block>
-  <block id="15c18e8871672785a51c88ae1cc6fc16" category="list-text">*policy di Snapshot*: assegna una policy di Snapshot a un volume o rimuovila.</block>
-  <block id="1c6028061af46e1a07d3ded2af94863d" category="list-text">*Policy di tiering*: modifica la policy di tiering che sposta i dati tra il tier di storage SSD e il tier di storage del capacity pool.</block>
-  <block id="a15ef3ce56336128da8fce551d8ecef4" category="list-text">*policy di esportazione NFS*: controlla quali client NFS possono accedere a un volume e quale livello di accesso hanno.</block>
-  <block id="d44f340d404def9855371ff243666f02" category="list-text">*share SMB/CIFS*: crea, modifica ed elimina le share SMB/CIFS e controlla quali utenti e gruppi possono accedervi.</block>
-  <block id="92f02644d31dcb70ce905a4dbd378efc" category="inline-link-macro">Scopri come gestire le impostazioni del volume</block>
-  <block id="a8592fef93750877de2e7fc1df2d9d83" category="list-text"><block ref="a8592fef93750877de2e7fc1df2d9d83" category="inline-link-macro-rx"></block></block>
-  <block id="c8dacaf7612ebe66f2013beb0d6735d3" category="inline-link-macro">Scopri come gestire la capacità del volume</block>
-  <block id="4f768ef5e32d4a5e4788091b98223055" category="list-text"><block ref="4f768ef5e32d4a5e4788091b98223055" category="inline-link-macro-rx"></block></block>
-  <block id="74bd818fbc8d5f935db12a1c36f5e61c" category="inline-link-macro">Scopri come assegnare una policy di Snapshot</block>
-  <block id="0b4bb4844dcdbd406be738a55055896f" category="list-text"><block ref="0b4bb4844dcdbd406be738a55055896f" category="inline-link-macro-rx"></block></block>
-  <block id="44acc1a19460b0e70179f202d9269aa6" category="inline-link-macro">Scopri come modificare la policy di tiering</block>
-  <block id="09b7565b01b557e6ef486e7ab96736fd" category="list-text"><block ref="09b7565b01b557e6ef486e7ab96736fd" category="inline-link-macro-rx"></block></block>
-  <block id="d501c6ebc0a9765e7745cd8ba0eee847" category="inline-link-macro">Scopri come gestire la policy di esportazione NFS</block>
-  <block id="38d5dfe89072da5869a7f561531f8864" category="list-text"><block ref="38d5dfe89072da5869a7f561531f8864" category="inline-link-macro-rx"></block></block>
-  <block id="790c1f71a8933589923f22518d11b7cb" category="inline-link-macro">Scopri come gestire le share SMB/CIFS</block>
-  <block id="cfb4781a3f5af73da7344fbbb40a431e" category="list-text"><block ref="cfb4781a3f5af73da7344fbbb40a431e" category="inline-link-macro-rx"></block></block>
-  <block id="ceafd7c746c5edef48abb63a391ea415" category="inline-link-macro">Scopri come clonare un volume</block>
-  <block id="e1b48e47a9741388411ed03cd0041632" category="list-text"><block ref="e1b48e47a9741388411ed03cd0041632" category="inline-link-macro-rx"></block></block>
-  <block id="4deb08b3cffe4ebe61f4cccf5139b7ec" category="inline-link-macro">Scopri come dividere un volume clonato</block>
-  <block id="fe68782113f57e26a59d5ca60296ec69" category="list-text"><block ref="fe68782113f57e26a59d5ca60296ec69" category="inline-link-macro-rx"></block></block>
   <block id="16ef3e8d982a97d345cbc704a86f0416" category="section-title">Miglioramenti del pool di storage</block>
   <block id="0d594aa42382c8b623e621ef6db33b65" category="paragraph">Ora puoi creare una VM di storage per un pool di storage OCI NSS dalla relativa pagina delle risorse in Workload Factory e aggiungere, modificare e rimuovere i tag del pool di storage dall'Inventory per aiutarti a categorizzare le risorse. Puoi anche aumentare manualmente la capacità di storage SSD di un pool di storage quando l'utilizzo supera la soglia impostata, oppure ridurla per risparmiare quando non hai più bisogno di quella capacità. Per evitare di monitorare manualmente gli inode, puoi lasciare che Workload Factory li gestisca automaticamente.</block>
-  <block id="92bf638247694f06b92806da3911108c" category="inline-link-macro">Scopri come gestire la capacità del pool di storage e gli inode</block>
-  <block id="4ebab1c2d77137ea143a63f94f8045c8" category="list-text"><block ref="4ebab1c2d77137ea143a63f94f8045c8" category="inline-link-macro-rx"></block></block>
   <block id="f424401b4d76d366be6ca557e2b898d9" category="paragraph">Ora puoi creare ed eliminare volumi OCI NSS e visualizzarne i dettagli dal Volumes explorer in Workload Factory.</block>
   <block id="c85ca0179a4bc342cff164601ef2b928" category="section-title">Gestisci l'accesso, le impostazioni e la capacità dei volumi OCI NSS</block>
-  <block id="d79f2e6a9ee153f7760b3bc89043aaaa" category="paragraph">Ora puoi gestire le seguenti impostazioni per i volumi OCI NSS da Esplora volumi in Workload Factory.</block>
-  <block id="030e2ab7ba9d4656e491808039f7f8c7" category="list-text">*Visualizza il comando mount*: ottieni il punto di montaggio di un volume per montarlo come CIFS share o su un client NFS.</block>
   <block id="d2d40d9589bc0006ef3df0199edcc583" category="section-title">Miglioramenti alla protezione dei dati</block>
   <block id="b6567779c58d90201dc4a27329076160" category="paragraph">Ora puoi proteggere i volumi OCI NSS assegnando una policy di snapshot o clonando un volume in Workload Factory.</block>
-  <block id="5ac0b1132a792ee94b033cc2f5c98668" category="list-text">*Clonazione del volume*: clonare un volume per crearne una copia in lettura/scrittura a scopo di test, senza consentire agli utenti l'accesso ai dati di produzione.</block>
-  <block id="4bc34b7a81efe4e4b845c865648ac72a" category="list-text">*Suddivisione del clone*: separa un volume clonato dal suo volume d'origine quando desideri che il clone diventi un volume indipendente.</block>
   <block id="b2657a761f8e49e76ff5e50e521838dc" category="list-text">*Supporto GA per risorse isolate*: se esegui NetApp Backup and Recovery in NetApp Console local deployment, puoi rilevare, proteggere e ripristinare le risorse Kubernetes isolate. Questa funzionalità non è più in anteprima ed è ora generalmente disponibile per questa versione.</block>
+  <block id="8272f5b23e79d0ee33bd5151dcddc454" category="inline-link-macro">Crea una VM di storage</block>
+  <block id="874f3aadcc9db6b57f508d621e5629af" category="list-text"><block ref="874f3aadcc9db6b57f508d621e5629af" category="inline-link-macro-rx"></block></block>
+  <block id="8b6714144e818d8e9605b362685bcd2b" category="inline-link-macro">Gestisci i tag del pool di storage</block>
+  <block id="9e4684f4556381284008470e9766a6f6" category="list-text"><block ref="9e4684f4556381284008470e9766a6f6" category="inline-link-macro-rx"></block></block>
+  <block id="c1b2eeb6111a978d99988c8b40b18274" category="inline-link-macro">Gestisci la capacità e gli inode del pool di storage</block>
+  <block id="469dbac9e7841ef15220bf1380cf52c8" category="list-text"><block ref="469dbac9e7841ef15220bf1380cf52c8" category="inline-link-macro-rx"></block></block>
+  <block id="dc88dce8ec264777b2f90ec0af744f43" category="inline-link-macro">Crea un volume</block>
+  <block id="f5d249957dcca16cb894a647715952ed" category="list-text"><block ref="f5d249957dcca16cb894a647715952ed" category="inline-link-macro-rx"></block></block>
+  <block id="ec4fc4cb1b37373b785aaee6062cfec7" category="inline-link-macro">Visualizza i dettagli del volume</block>
+  <block id="1f8252425a6f0fadc987869c6d785e1b" category="list-text"><block ref="1f8252425a6f0fadc987869c6d785e1b" category="inline-link-macro-rx"></block></block>
+  <block id="8e9a64bda9d21f945b6489df2e7946e1" category="inline-link-macro">Elimina un volume</block>
+  <block id="ce99addc9d1245d0c80fdf77ddc8969f" category="list-text"><block ref="ce99addc9d1245d0c80fdf77ddc8969f" category="inline-link-macro-rx"></block></block>
+  <block id="b2f20f252c5e45955c623822718e5297" category="paragraph">Ora puoi gestire le seguenti impostazioni per i volumi OCI NSS da Volumes Explorer in Workload Factory.</block>
+  <block id="33979f75716b85bb061cad70c4909cc0" category="inline-link-macro">Impostazioni del volume</block>
+  <block id="356cd6393d9952490b59fcf4447511f6" category="list-text"><block ref="7f4044c1b77efbd44d44524c8bfa33dc" category="inline-link-macro-rx"></block>: modificare il carico di lavoro, gestire i punti di montaggio (percorsi di giunzione), modificare i tag del volume e attivare o disattivare l'efficienza dello storage.</block>
+  <block id="5d8bdae6b2483b4c4c9fa1dde086e0ca" category="inline-link-macro">Capacità del volume</block>
+  <block id="87a04e367cb65e347d3de5fd229a087c" category="list-text"><block ref="66c67ebe12251c17804e0c75c37114cf" category="inline-link-macro-rx"></block>: aumentare o diminuire la dimensione allocata di un volume, oppure attivare l'espansione automatica del volume fino a una dimensione massima.</block>
+  <block id="fabea8658161c3de0e08742a1ab72c7e" category="inline-link-macro">Policy di tiering</block>
+  <block id="794f0b92b7a803941b526a0002c72232" category="list-text"><block ref="824529f6709d9163cd5eb569b87400ed" category="inline-link-macro-rx"></block>: modifica la policy di tiering che sposta i dati tra il tier di storage SSD e il tier di storage del capacity pool.</block>
+  <block id="1b33973586b9faedf3a6dacf72eee6a8" category="inline-link-macro">Visualizza il comando mount</block>
+  <block id="325179d9eab080ee22df5f1cf4cb5ae4" category="list-text"><block ref="ac989857fde87815a675aaf3b52a268b" category="inline-link-macro-rx"></block>: ottieni il punto di montaggio di un volume per montare il volume come CIFS share o su un client NFS.</block>
+  <block id="544c0030ccacb01419d608f00b569e56" category="inline-link-macro">policy di esportazione NFS</block>
+  <block id="8fb337ddb0d3c410f49a69f779bf385b" category="list-text"><block ref="51c6a3e880d2d83e4ca4ac3363446d12" category="inline-link-macro-rx"></block>: consente di controllare quali client NFS possono accedere a un volume e quali autorizzazioni di accesso hanno.</block>
+  <block id="8c1e70670bb563d3db48c77314de7ac2" category="inline-link-macro">Condivisioni SMB/CIFS</block>
+  <block id="70d033b49d84c7747504a91fb13af265" category="list-text"><block ref="bddf99f2342a24d46715cb36dd94e6c4" category="inline-link-macro-rx"></block>: creare, modificare ed eliminare share SMB/CIFS e controllare quali utenti e gruppi possono accedervi.</block>
+  <block id="8e4e2f9a50d6df53289cad00904cd7c2" category="list-text"><block ref="58d9c324e175624f0928da9728925d5a" category="inline-link-macro-rx"></block>: assegnare o rimuovere una policy di snapshot a un volume.</block>
+  <block id="4a01107e2a00479e0aae8c8338a6e4df" category="inline-link-macro">Clonazione del volume</block>
+  <block id="ca360bf819aa6ed4af4c828124853b6b" category="list-text"><block ref="077823e964ad25bac0ad2209b8ceb829" category="inline-link-macro-rx"></block>: clonare un volume per crearne una copia di lettura/scrittura a scopo di test, senza concedere agli utenti l'accesso ai dati di produzione.</block>
+  <block id="c156cd3e836626a070577265a3143d9c" category="inline-link-macro">scissione del clone</block>
+  <block id="05bf36e92fdeb03e6664a26a81dbf95c" category="list-text"><block ref="371648013359928572d2f76c016eb17e" category="inline-link-macro-rx"></block>: separa un volume clonato dal suo volume d'origine quando vuoi che il clone diventi un volume indipendente.</block>
 </blocks>
